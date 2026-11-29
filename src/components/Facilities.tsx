@@ -94,7 +94,7 @@ const Facilities = () => {
                 </li>
                 <li className="flex items-start">
                   <LucideIcons.Coffee className="w-6 h-6 text-primary-600 dark:text-primary-400 mr-3 flex-shrink-0" />
-                  <span>Drikkevarer på køl til indkøbspris samt fri kaffe og te</span>
+                  <span>Drikkevarer på køl til fair pris samt fri kaffe og te</span>
                 </li>
                 <li className="flex items-start">
                   <LucideIcons.AlertTriangle className="w-6 h-6 text-amber-600 dark:text-amber-400 mr-3 flex-shrink-0" />

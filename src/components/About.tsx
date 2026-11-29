@@ -15,8 +15,8 @@ const About = () => {
             </h2>
             <div className="space-y-4 text-lg text-gray-700 dark:text-gray-300">
               <p>
-                Velkommen til min store have, hvor cyklister og vandrere kan finde ro og hvile efter en lang dag på
-                farten. Mit navn er Elin, og jeg ser frem til at åbne min have for overnattende gæster.
+                Velkommen til min store have, hvor cyklister, motorcyklister og vandrere kan finde ro og hvile efter en lang dag på
+                farten. Mit navn er Elin, og med et forrygende start i 2026, ser jeg frem til ny sæson med overnattende gæster i haven.
 
               </p>
               <p>
@@ -27,7 +27,7 @@ const About = () => {
               <p>
                 Uanset om du er på en cykeltur gennem Danmark eller bare har brug for et roligt sted
                 at overnatte, er du hjertelig velkommen i min have. Her kan du slappe af, nyde blomsterne og
-                lade batterierne op til næste etape af dit eventyr.
+                lade batterierne op til næste etape af din tur.
               </p>
             </div>
 
