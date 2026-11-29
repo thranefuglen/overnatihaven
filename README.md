@@ -2,6 +2,8 @@
 
 En hjemmeside og API til Elins Have, hvor cyklister og vandrere kan booke overnatning i en smuk have i Ribe.
 
+<!-- Deploy-verifikation efter nedgradering til Vercel Hobby (29-11-2026) -->
+
 ## Tech Stack
 
 | Lag | Teknologi |
