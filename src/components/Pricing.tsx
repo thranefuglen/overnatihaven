@@ -1,4 +1,4 @@
-import { Tent, Home, BedDouble, Coffee, Egg, Info } from 'lucide-react'
+import { Tent, Home, Coffee, Egg, Info } from 'lucide-react'
 
 interface SleepOption {
   icon: typeof Tent
@@ -19,18 +19,11 @@ const sleepOptions: SleepOption[] = [
   },
   {
     icon: Home,
-    title: 'Ét shelter med god madras',
-    description: 'Sov tørt og blødt i shelter på en god madras. Medbring selv sovepose.',
-    priceDkk: 60,
-    priceEur: 8,
+    title: 'Shelter med gode madrasser og plads til 4',
+    description: 'Sov tørt og blødt i shelter på gode madrasser — plads til 4. Medbring selv sovepose.',
+    priceDkk: 75,
+    priceEur: 10,
     highlighted: true,
-  },
-  {
-    icon: BedDouble,
-    title: 'Ét shelter med opredning',
-    description: 'Madras med opredning — dyne, pude og sengetøj.',
-    priceDkk: 100,
-    priceEur: 15,
   },
 ]
 
@@ -84,7 +77,7 @@ const Pricing = () => {
           Toilet, bad, køkken, el, grill og brænde inkluderet
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {sleepOptions.map((option) => {
             const OptionIcon = option.icon
             return (
@@ -124,6 +117,14 @@ const Pricing = () => {
           })}
         </div>
 
+        {/* Linen rental note */}
+        <div className="max-w-4xl mx-auto mt-6 text-center">
+          <p className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-50 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 text-sm font-medium">
+            <Info className="w-4 h-4" />
+            Lagen og håndklæder kan lejes for 10 kr / 1 € pr. stk.
+          </p>
+        </div>
+
         {/* Breakfast Add-on */}
         <div className="mt-16 max-w-5xl mx-auto">
           <div className="card overflow-hidden">
@@ -137,15 +138,15 @@ const Pricing = () => {
                 </div>
                 <h3 className="text-2xl md:text-3xl font-bold mb-3">Morgenmad</h3>
                 <div className="flex items-baseline gap-1">
-                  <span className="text-4xl font-bold">50</span>
+                  <span className="text-4xl font-bold">75</span>
                   <span className="text-xl">kr.</span>
                 </div>
-                <p className="text-sm opacity-90 mt-1">≈ 7 € · per person</p>
+                <p className="text-sm opacity-90 mt-1">≈ 10 € · per person</p>
               </div>
               <div className="md:col-span-3 p-8 md:p-10">
                 <h4 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">Morgenmaden inkluderer</h4>
                 <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-                  Rugbrød, boller, smør, ost, syltetøj, yoghurt, mysli, juice, kaffe og te — alt du behøver
+                  Rugbrød, boller, smør, ost, syltetøj, yoghurt, mysli, chiagrød, kanelsnurre, juice, kaffe og te — alt du behøver
                   for at komme godt fra start på en ny dag.
                 </p>
                 <div className="flex items-center gap-3 text-gray-600 dark:text-gray-400 text-sm">
@@ -163,7 +164,7 @@ const Pricing = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
                 <h4 className="font-semibold text-gray-900 dark:text-white mb-2">Betaling</h4>
-                <p className="text-gray-600 dark:text-gray-300">Betaling sker ved ankomst — kontant eller MobilePay accepteres</p>
+                <p className="text-gray-600 dark:text-gray-300">Betaling sker ved ankomst — kontant eller Vipps accepteres</p>
               </div>
               <div>
                 <h4 className="font-semibold text-gray-900 dark:text-white mb-2">Afbestilling</h4>
