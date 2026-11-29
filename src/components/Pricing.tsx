@@ -13,14 +13,14 @@ const sleepOptions: SleepOption[] = [
   {
     icon: Tent,
     title: 'I eget telt',
-    description: 'Slå dit eget telt op i haven og nyd den friske luft.',
+    description: 'Slå teltet op i haven og nyd den friske luft.',
     priceDkk: 50,
     priceEur: 7,
   },
   {
     icon: Home,
     title: 'Shelter med gode madrasser og plads til 4',
-    description: 'Sov tørt og blødt i shelter på gode madrasser — plads til 4. Medbring selv sovepose.',
+    description: 'Sov tørt og blødt i shelter og lyt til naturens lyde. Medbring selv sovepose.',
     priceDkk: 75,
     priceEur: 10,
     highlighted: true,
@@ -121,7 +121,7 @@ const Pricing = () => {
         <div className="max-w-4xl mx-auto mt-6 text-center">
           <p className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-50 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 text-sm font-medium">
             <Info className="w-4 h-4" />
-            Lagen og håndklæder kan lejes for 10 kr / 1 € pr. stk.
+            Lagen, pudebetræk og håndklæder kan lejes for 10 kr / 1 € pr. stk.
           </p>
         </div>
 
